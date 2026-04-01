@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-slate-50);
+  color: var(--color-slate-900);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+@media print {
+  @page {
+    margin: 1cm;
+    size: portrait;
+  }
+
+  aside,
+  header>div:last-child {
+    display: none !important;
+  }
+
+  .overflow-hidden,
+  .overflow-auto {
+    overflow: visible !important;
+  }
+
+  body,
+  .min-h-screen {
+    background-color: white !important;
+    color: black !important;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
