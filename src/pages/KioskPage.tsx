@@ -313,7 +313,6 @@ export default function KioskPage() {
                                 sublabel={t('kiosk.sub_excellent')}
                                 onClick={() => handleRating(t('kiosk.emoji_excellent'), 'excellent', 5)}
                                 animationType="bounce"
-                                colorClass="text-emerald-500"
                             />
                             <EmojiButton
                                 icon={AnimatedGood}
@@ -322,7 +321,6 @@ export default function KioskPage() {
                                 onClick={() => handleRating(t('kiosk.emoji_good'), 'good', 4)}
                                 animationType="float"
                                 delay={0.2}
-                                colorClass="text-blue-500"
                             />
                             <EmojiButton
                                 icon={AnimatedAverage}
@@ -331,7 +329,6 @@ export default function KioskPage() {
                                 onClick={() => handleRating(t('kiosk.emoji_average'), 'average', 3)}
                                 animationType="wiggle"
                                 delay={0.4}
-                                colorClass="text-amber-500"
                             />
                             <EmojiButton
                                 icon={AnimatedBad}
@@ -340,7 +337,6 @@ export default function KioskPage() {
                                 onClick={() => handleRating(t('kiosk.emoji_bad'), 'bad', 1)}
                                 animationType="pulse"
                                 delay={0.6}
-                                colorClass="text-rose-500"
                             />
                         </div>
 
